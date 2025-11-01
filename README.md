@@ -62,12 +62,7 @@ ollama pull embeddinggemma:latest
 ollama pull granite3.1-moe:1b
 ```
 
-3. Start Qdrant (Docker):
-```bash
-docker run -p 6333:6333 qdrant/qdrant
-```
-
-4. Configure `.env.prod` with these settings:
+3. Configure `.env.prod` with these settings:
 ```env
 # Qdrant Configuration
 QDRANT_HOST="qdrant_url_here"
@@ -91,7 +86,7 @@ SUPPORTED_LANGUAGES=en,bn,benglish
 SIMILARITY_THRESHOLD=0.3
 ```
 
-5. Run the application:
+4. Run the application:
 ```bash
 uvicorn main:app --host 0.0.0.0 --port 8000 --reload
 ```
@@ -171,7 +166,7 @@ External chatbot flow trigger endpoint.
 }
 ```
 
-## Architecture Diagram
+## High Level Diagram
 
 ```mermaid
 graph TD
