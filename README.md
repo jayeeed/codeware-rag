@@ -2,7 +2,7 @@
 
 ## Setup Instructions
 
-```bash
+```env
 Important_Note: .env.prod file is share as attachment on the submission email.
 ```
 
@@ -45,7 +45,7 @@ docker-compose up -d
 4. Access the application:
 - API: http://localhost:8000
 - Swagger: http://localhost:8000/docs
-- UI: http://localhost:8080
+- Chat UI: http://localhost:8080
 - Ollama: http://localhost:11434
 
 ### Local Setup
